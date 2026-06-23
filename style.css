@@ -1,0 +1,43 @@
+.purple-heading{
+    color:purple;
+}
+.darkgreen{
+    font-size:20px;
+    color:darkgreen;
+}
+.navbar{
+    background:black;
+    padding:15px;
+}
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin-right:20px;
+}
+/* Task 14 */
+.form-input{
+    width:300px;
+    padding:10px;
+    border:1px solid gray;
+    border-radius:5px;
+}
+.college-header{
+    background:navy;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+.college-nav{
+    background:lightgray;
+    padding:15px;
+}
+.college-nav a{
+    text-decoration:none;
+    margin-right:20px;
+}
+.selector-heading{
+    color:red;
+}
+.selector-para{
+    color:blue;
+}
